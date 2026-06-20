@@ -1,0 +1,14 @@
+Refine skill die nodig zijn om de architectuur te maken (master builder clinic)
+- [ ] Werk voorbeeld meer uit
+- [ ] maak presentatie "Wat ik geleerd heeft en wat het ons kan brengen"
+	- [ ] huidige werkwijze
+	- [ ] persentatie voor en hoe we voor ogen haddden om dit te verbetern met opencode en de nadelen
+	- [ ] wat ik geleerd heeft
+	- [ ] wat zijn de voordelen
+	- [ ] welke stappen kunnen we zetten
+		- [ ] aanschaf hardeware local AI
+		- [ ] 
+	- [ ] Kosten besparing bereken
+	- [ ] 
+- [ ] plan meeting "Wat ik geleerd heeft en wat het ons kan brengen" in met Rob en review wat beter kan
+- [ ] plan meeting "Wat ik geleerd heeft en wat het ons kan brengen" in met Bas & Rob
